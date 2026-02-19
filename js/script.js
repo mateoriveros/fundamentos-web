@@ -4,5 +4,5 @@ const boton = document.getElementById("miBoton");
 
 boton.addEventListener("click", function() {
     const nombre = document.getElementById("nombre").value;
-    alert("Hola " + nombre + ", gracias por enviar el formulario.");
+    alert("Hola, muchas gracias " + nombre + ", por enviar el formulario.");
 });
